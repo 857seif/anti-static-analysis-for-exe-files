@@ -1,4 +1,8 @@
 # 🛡️ Anti Static Analysis — Packer-to-Source
+#anti-static-analysis-for-exe-files
+Moved to Codeberg: https://codeberg.org/857seif/anti-static-analysis-for-exe-files
+This repo is now a read-only mirror. New commits, releases and issues are on Codeberg.
+
 
 A Windows GUI tool that converts any EXE into an **internally-encrypted C++ source file**, recompiled from scratch every time. The final binary decrypts itself at runtime and maps the original PE into memory by itself (Manual Mapping) — with no external packing layer at all.
 
